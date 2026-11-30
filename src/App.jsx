@@ -325,7 +325,7 @@ function App() {
               rel="noreferrer"
             >
               <strong>LinkedIn</strong>
-              <span>linkedin.com/in/muhamad-mufa-a8a438362</span>
+              <span>linkedin.com/in/muhamad-mufa</span>
             </a>
 
             <a
