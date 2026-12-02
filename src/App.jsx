@@ -121,9 +121,15 @@ const certificates = [
   },
   {
     title: 'English Proficiency Test (EPT) Certificate',
-    issuer: 'Language Center Universitas Komputer Indonesia.',
+    issuer: 'Language Center Universitas Komputer Indonesia',
     description:
       'Sertifikat hasil tes kemampuan bahasa Inggris sebagai bukti pengukuran kompetensi berbahasa Inggris.',
+  },
+  {
+    title: 'Gemini Certified Student – University',
+    issuer: 'Google for Education',
+    description:
+      'Kualifikasi yang menunjukkan pemahaman, keterampilan, dan kompetensi dasar dalam penggunaan teknologi Google AI.',
   },
 ]
 
