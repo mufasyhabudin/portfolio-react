@@ -119,6 +119,12 @@ const certificates = [
     description:
       'Sertifikasi keamanan komputer yang berfokus pada pemahaman dasar keamanan informasi, perlindungan data, dan praktik penggunaan komputer secara aman. (Expired 2023)',
   },
+  {
+    title: 'English Proficiency Test (EPT) Certificate',
+    issuer: 'Language Center Universitas Komputer Indonesia.',
+    description:
+      'Sertifikat hasil tes kemampuan bahasa Inggris sebagai bukti pengukuran kompetensi berbahasa Inggris.',
+  },
 ]
 
 function SectionHeading({ eyebrow, title, description }) {
