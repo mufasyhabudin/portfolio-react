@@ -103,7 +103,7 @@ const certificates = [
   },
   {
     title: 'Sertifikat Kompetensi Hardware Komputer',
-    issuer: 'Universitas Komputer Indonesia',
+    issuer: 'Direktorat AP2SC – Universitas Komputer Indonesia',
     description:
       'Sertifikat pelatihan kompetensi di bidang perangkat keras komputer, meliputi pengenalan komponen, perakitan, dan pemeliharaan komputer.',
   },
