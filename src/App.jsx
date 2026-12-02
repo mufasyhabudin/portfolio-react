@@ -113,6 +113,12 @@ const certificates = [
     description:
       'Sertifikasi dasar konfigurasi dan administrasi jaringan menggunakan MikroTik. (Expired 2024)',
   },
+   {
+    title: 'Certified Secure Computer User v2 (CSCU)',
+    issuer: 'EC-Council',
+    description:
+      'Sertifikasi keamanan komputer yang berfokus pada pemahaman dasar keamanan informasi, perlindungan data, dan praktik penggunaan komputer secara aman. (Expired 2023)',
+  },
 ]
 
 function SectionHeading({ eyebrow, title, description }) {
