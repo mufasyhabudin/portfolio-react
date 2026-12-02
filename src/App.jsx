@@ -129,7 +129,7 @@ const certificates = [
     title: 'Gemini Certified Student – University',
     issuer: 'Google for Education',
     description:
-      'Kualifikasi yang menunjukkan pemahaman, keterampilan, dan kompetensi dasar dalam penggunaan teknologi Google AI.',
+      'Kualifikasi yang menunjukkan pemahaman, keterampilan, dan kompetensi dasar dalam penggunaan teknologi Google AI. (Expired 2029)',
   },
 ]
 
