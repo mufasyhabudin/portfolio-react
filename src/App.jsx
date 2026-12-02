@@ -102,7 +102,7 @@ const certificates = [
       'Sertifikasi kompetensi profesional di bidang Data Analyst sebagai bukti kemampuan dalam proses pengolahan dan analisis data.',
   },
   {
-    title: 'Sertifikat Hardware',
+    title: 'Sertifikat Kompetensi Hardware Komputer',
     issuer: 'Universitas Komputer Indonesia',
     description:
       'Sertifikat pelatihan kompetensi di bidang perangkat keras komputer, meliputi pengenalan komponen, perakitan, dan pemeliharaan komputer.',
