@@ -99,13 +99,13 @@ const certificates = [
     title: 'Sertifikat Kompetensi Data Analyst',
     issuer: 'BNSP',
     description:
-      'Sertifikasi kompetensi di bidang Data Analyst.',
+      'Sertifikasi kompetensi profesional di bidang Data Analyst sebagai bukti kemampuan dalam proses pengolahan dan analisis data.',
   },
   {
     title: 'Sertifikat Hardware',
     issuer: 'Universitas Komputer Indonesia',
     description:
-      'Sertifikat pelatihan atau kompetensi terkait perangkat keras komputer.',
+      'Sertifikat pelatihan kompetensi di bidang perangkat keras komputer, meliputi pengenalan komponen, perakitan, dan pemeliharaan komputer.',
   },
   {
     title: 'MTCNA (MikroTik Certified Network Associate)',
