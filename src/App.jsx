@@ -107,6 +107,12 @@ const certificates = [
     description:
       'Sertifikat pelatihan atau kompetensi terkait perangkat keras komputer.',
   },
+  {
+    title: 'MTCNA (MikroTik Certified Network Associate)',
+    issuer: 'Mikrotik',
+    description:
+      'Sertifikasi dasar konfigurasi dan administrasi jaringan menggunakan MikroTik. (Expired 2024)',
+  },
 ]
 
 function SectionHeading({ eyebrow, title, description }) {
