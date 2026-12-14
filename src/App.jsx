@@ -174,7 +174,7 @@ const translations = {
         description:
           'Terlibat dalam pengembangan aplikasi inventori gudang berbasis web untuk mendukung pencatatan dan pengelolaan data barang pada Divisi Teknologi Informasi.',
         technologies: ['PHP', 'Laravel', 'MySQL'],
-        link: '',
+        link: 'https://github.com/mufasyhabudin/project-inventory-pindad.git',
       },
       {
         title: 'Personal Portfolio Website',
