@@ -396,7 +396,7 @@ const translations = {
         description:
           'Contributed to the development of a web-based warehouse inventory application to support item data recording and management within the Information Technology Division.',
         technologies: ['PHP', 'Laravel', 'MySQL'],
-        link: '',
+        link: 'https://github.com/mufasyhabudin/project-inventory-pindad.git',
       },
       {
         title: 'Personal Portfolio Website',
